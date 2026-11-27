@@ -13,9 +13,9 @@ There is no PROMPT.md in this repo. The SOP you write from [`TEMPLATE.md`](TEMPL
 - Change the review: replace the three questions with your own, and keep them on the task so the owner sees them.
 - Turn it off: delete the recurring task. The SOP still works; nobody is reminded to check it.
 
-## A Littlebird routine watches for missing SOPs, drifting SOPs and new bottlenecks
+## A routine watches for missing SOPs, drifting SOPs and new bottlenecks
 
-**What it does.** A routine in Littlebird watches for drift: where the team's real work no longer matches what's written, the steps that have quietly started slowing everything down, and new procedures that need an SOP of their own.
+**What it does.** A routine watches for drift: where the team's real work no longer matches what's written, the steps that have quietly started slowing everything down, and new procedures that need an SOP of their own.
 
 **Why it's there.** The reminder makes sure the SOP gets reviewed. The routine tells you what to review.
 

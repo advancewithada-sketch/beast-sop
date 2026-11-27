@@ -16,7 +16,7 @@ There is no prompt to paste here. The SOP is the prompt. The template is in [`TE
 ## Features
 
 - Every SOP is a recurring task with a quarterly review reminder
-- A Littlebird routine watches for missing SOPs, drifting SOPs and new bottlenecks
+- A routine watches for missing SOPs, drifting SOPs and new bottlenecks
 - One template written for humans and AI agents alike
 - Handed to an agent, it runs the process, answers the team, checks the work and covers the handover
 
@@ -38,7 +38,7 @@ Write the SOP for each one you find.
 
 1. **Gets written.** You fill in [`TEMPLATE.md`](TEMPLATE.md): owner and last reviewed date, prerequisites, purpose, workflow, procedure, roles and responsibilities (RACI), and policy. Write it for the newest person on your team, with action verbs.
 2. **Stays alive.** Each SOP lives in your project management tool as a recurring task, assigned to its owner, with a quarterly reminder. At each review you ask: what's working, what's breaking, what can we automate next?
-3. **Gets watched.** A Littlebird routine watches for drift: where the team's real work no longer matches what's written, the steps that have quietly started slowing everything down, and new procedures that need an SOP of their own. The reminder makes sure it gets reviewed. The routine tells you what to review.
+3. **Gets watched.** A routine watches for drift: where the team's real work no longer matches what's written, the steps that have quietly started slowing everything down, and new procedures that need an SOP of their own. The reminder makes sure it gets reviewed. The routine tells you what to review.
 4. **Goes to an agent.** Because it is written for humans and AI agents alike, the SOP can go straight to an agent in Claude, ChatGPT or a custom bot. It runs the process, like client onboarding from start to finish. It answers the team, so a new hire asks the agent instead of messaging you. It checks the work against your policy before anything goes out. And when someone is out or moves on, it keeps following the SOP while the RACI shows who's accountable.
 
 ## What stays yours
@@ -56,7 +56,7 @@ Do it manually first, perfect it, and then automate it. The SOP is the first ste
 1. Pick the first process with the six boxes and three questions above.
 2. Copy [`TEMPLATE.md`](TEMPLATE.md) and fill it in by hand.
 3. Add it to your project tool as a recurring task, assigned to its owner, with a quarterly review reminder.
-4. Set up a routine (Littlebird, in the original) to watch for missing SOPs, drifting SOPs and new bottlenecks.
+4. Set up a routine to watch for missing SOPs, drifting SOPs and new bottlenecks.
 5. When the SOP is true to how the work runs today, hand it to an agent.
 
 ## Files
@@ -69,5 +69,3 @@ Do it manually first, perfect it, and then automate it. The SOP is the first ste
 ## Shared as-is
 
 This is the SOP method as one Fractional COO uses it, with every personal detail taken out. No support, no roadmap. Fork it and make it yours.
-
-Made by Ada, Fractional COO, at [The Optimized CEO](https://www.theoptimized.ceo). I build the backend your business actually runs on.
